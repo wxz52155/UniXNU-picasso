@@ -41,7 +41,7 @@ concurrency:
 
 jobs:
   build:
-    runs-on: macos-15-intel
+    rruns-on: macos-15
     timeout-minutes: 360
     defaults:
       run:
